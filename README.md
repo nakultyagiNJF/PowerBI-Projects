@@ -79,8 +79,6 @@ This repository contains my Power BI projects focused on transforming raw data i
 
 **Objective:** Give a single view of hub, driver, and fleet performance to reduce delays, plan maintenance, and improve customer satisfaction.
 
-**Project Link:** [View Project](https://github.com/nakultyagiNJF/PowerBI-Projects/tree/main/SwiftRoute-Logistics)
-
 ---
 
 **Skills Demonstrated:** Power BI Development, Power Query, DAX, KPI Development, Data Visualization, Interactive Filters, Business Intelligence, Data Analysis
